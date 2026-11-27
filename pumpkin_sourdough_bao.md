@@ -2,17 +2,17 @@ Adapted from Modernist Cuisine's steamed buns that use yeast and [The Takeout's 
 
 ## Bao buns
 
-|     | Ingredients        | Weight | Baker's % |
-| --- | ------------------ | ------ | --------- |
-| ①   | Pumpkin puree      | 228g   |           |
-|     | Starter            | 200g   |           |
-|     | Nonfat milk powder | 45g    |           |
-| ②   | Bread flour        | 347g   |           |
-|     | Cane sugar         | 59.5g  |           |
-|     | Brown sugar        | 25.5g  |           |
-|     | Potato starch      | 55g    |           |
-|     | Avocado oil        | 20g    |           |
-|     | Salt               | 10g    |           |
+|     | Ingredients         | Weight | Baker's % |
+| --- | ------------------- | ------ | --------- |
+| ①   | Pumpkin puree      | 228g   | 65.7%          |
+|     | Starter             | 200g   | 57.6%          |
+|     | Nonfat milk powder  | 45g    | 13%          |
+| ②   | Bread flour        | 347g   | 100%            |
+|     | Cane sugar         | 59.5g  |  17.1%         |
+|     | Brown sugar        | 25.5g  |  7.3%         |
+|     | Potato starch      | 55g    |  15.9%         |
+|     | Avocado oil        | 20g    |  5.8%         |
+|     | Salt               | 10g    |  2.9%         |
 |     |                    |        |           |
 |     | Yield              | ~1kg   |           |
 1. Combine ① in mixer's bowl and mix mostly homogenous
